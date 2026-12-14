@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>exam Part-2</title>
+</head>
+
+<body>
+    <main>
+        <section>
+            <table>
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>მიმართულება</th>
+                        <th></th>
+                        <th>React</th>
+                        <th>Node.js</th>
+                        <th>SQL</th>
+                        <th></th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td rowspan="2">Frontend</td>
+                        <td>ლუკა</td>
+                        <td>91</td>
+                        <td>87</td>
+                        <td>89</td>
+                        <td>89.0</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>ნინო</td>
+                        <td>96</td>
+                        <td>94</td>
+                        <td>95</td>
+                        <td>95.0</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Backend</td>
+                        <td>სანდრო</td>
+                        <td>78</td>
+                        <td>82</td>
+                        <td>76</td>
+                        <td>78.7</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="6">საშუალო კურსის ქულა</td>
+                        <td>87.3</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+    </main>
+
+
+
+    <section class="audio">
+        <h2>Audio</h2>
+        <audio controls preload="metadata">
+
+            <source src="./assets/audio/Small Dog Barking Sound Effect - Sound Fx Central (144p).mp4"
+                type="audio/mpeg" />
+            <source src="./assets/audio/Small Dog Barking Sound Effect - Sound Fx Central (144p).ogg"
+                type="audio/ogg" />
+        </audio>
+    </section>
+
+
+    <section class="video">
+        <h2>Video</h2>
+        <video width="660" height="600" controls muted loop preload="metadata" poster="./assets/video/pancil.jpg">
+            <source src="./assets/video/2021 LG OLED l Ink Art 4K HDR 60fps - LG Global (480p).mp4" type="video/mp4" />
+            <source src="./assets/video/2021 LG OLED l Ink Art 4K HDR 60fps - LG Global (480p).ogg" type="video/ogg">
+        </video>
+    </section>
+
+    <section class="iframe">
+        <h2>Iframe</h2>
+        <div>
+            <iframe width="860" height="501" src="https://www.youtube.com/embed/QvsQ9hYKq7c"
+                title="YouTube video player" allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+
+    <section class="registration-card" aria-labelledby="form-title">
+      <header class="form-header">
+        <h1 id="form-title">რეგისტრაციის ფორმა</h1>
+        <p>შეავსე ველები ანგარიშის შესაქმნელად</p>
+      </header>
+
+      <form
+        class="registration-form"
+        action="https://httpbin.org/post"
+        method="post"
+        autocomplete="on"
+      >
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input
+            type="text"
+            id="full-name"
+            name="full_name"
+            placeholder="მაგ.: დაჩი კურცხალია"
+            minlength="2"
+            maxlength="60"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="name@example.com"
+            maxlength="100"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="მინ. 8 სიმბოლო (ასო და ციფრი)"
+            minlength="8"
+            maxlength="32"
+            pattern="^(?=.*[A-Za-z])(?=.*\d).{8,}$"
+            autocomplete="new-password"
+            required
+          />
+          <small class="hint-text">მინიმუმ 8 სიმბოლო, ერთი ასო და ერთი ციფრი.</small>
+        </div>
+
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input
+            type="number"
+            id="age"
+            name="age"
+            placeholder="18"
+            min="13"
+            max="120"
+            value="18"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="birth-date">Birth Date</label>
+          <input
+            type="date"
+            id="birth-date"
+            name="birth_date"
+            min="1906-01-01"
+            max="2026-12-31"
+            autocomplete="bday"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="role">Account Type (readonly)</label>
+          <input
+            type="text"
+            id="role"
+            name="account_type"
+            value="Student Developer"
+            readonly
+          />
+        </div>
+
+
+
+        <fieldset class="form-group fieldset-box">
+          <legend>Gender</legend>
+          <div class="choice-list">
+            <label class="choice-item" for="gender-male">
+              <input
+                type="radio"
+                id="gender-male"
+                name="gender"
+                value="male"
+                checked
+                required
+              />
+              <span>Male</span>
+            </label>
+
+            <label class="choice-item" for="gender-female">
+              <input
+                type="radio"
+                id="gender-female"
+                name="gender"
+                value="female"
+              />
+              <span>Female</span>
+            </label>
+
+            <label class="choice-item" for="gender-other">
+              <input
+                type="radio"
+                id="gender-other"
+                name="gender"
+                value="other"
+              />
+              <span>Other</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-group fieldset-box">
+          <legend>Skills</legend>
+          <div class="choice-list">
+            <label class="choice-item" for="skill-html">
+              <input
+                type="checkbox"
+                id="skill-html"
+                name="skills[]"
+                value="HTML"
+                checked
+              />
+              <span>HTML</span>
+            </label>
+
+            <label class="choice-item" for="skill-css">
+              <input
+                type="checkbox"
+                id="skill-css"
+                name="skills[]"
+                value="CSS"
+                checked
+              />
+              <span>CSS</span>
+            </label>
+
+            <label class="choice-item" for="skill-scss">
+              <input
+                type="checkbox"
+                id="skill-scss"
+                name="skills[]"
+                value="SCSS"
+              />
+              <span>SCSS</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="country">Country</label>
+          <select id="country" name="country" autocomplete="country-name" required>
+            <option value="" disabled>აირჩიე ქვეყანა</option>
+            <option value="GE" selected>საქართველო (Georgia)</option>
+            <option value="DE">გერმანია (Germany)</option>
+            <option value="US">აშშ (United States)</option>
+            <option value="GB">დიდი ბრიტანეთი (UK)</option>
+          </select>
+        </div>
+
+        <div class="form-group form-full">
+          <label for="about-me">About Me</label>
+          <textarea
+            id="about-me"
+            name="about_me"
+            rows="4"
+            minlength="10"
+            maxlength="400"
+            placeholder="დაწერე მოკლედ შენ შესახებ..."
+          ></textarea>
+        </div>
+
+        <div class="form-actions form-full">
+          <button type="submit" class="btn btn-submit">Submit</button>
+          <button type="reset" class="btn btn-reset">Reset</button>
+        </div>
+      </form>
+    </section>
+</body>
+
+</html>
